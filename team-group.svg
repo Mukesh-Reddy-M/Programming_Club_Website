@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#294151"/></pattern><g id="person"><circle cy="-30" r="22"/><path d="M-40 40v-10a40 40 0 0 1 80 0v10z"/></g></defs>
+<rect width="960" height="540" fill="#101e2d"/><rect width="960" height="540" fill="url(#grid)"/>
+<path d="M65 130V65h65m700 0h65v65M65 410v65h65m700 0h65v-65" fill="none" stroke="#579a94" stroke-width="3"/>
+<g fill="#365e68"><use href="#person" x="345" y="226"/><use href="#person" x="435" y="214"/><use href="#person" x="525" y="214"/><use href="#person" x="615" y="226"/></g><g fill="#75b8aa" stroke="#101e2d" stroke-width="5"><use href="#person" x="390" y="282"/><use href="#person" x="480" y="275"/><use href="#person" x="570" y="282"/></g>
+<text x="480" y="383" text-anchor="middle" fill="#bed3d6" font-family="monospace" font-size="20">Group photo placeholder</text></svg>

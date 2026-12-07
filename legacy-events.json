@@ -1,0 +1,165 @@
+[
+  {
+    "id": "web-builders",
+    "title": "Web Builders",
+    "type": "Workshop",
+    "poster": "web-builders.png",
+    "ranges": [
+      [
+        "2025-02-03",
+        "2025-03-04"
+      ],
+      [
+        "2025-04-04",
+        "2025-04-14"
+      ]
+    ],
+    "text": "Two phases of hands-on web development with daily HTML, CSS and JavaScript challenges."
+  },
+  {
+    "id": "techfest",
+    "title": "Tech Fest 2025",
+    "type": "Festival",
+    "poster": "techfest.jpg",
+    "ranges": [
+      [
+        "2025-04-28",
+        "2025-04-29"
+      ]
+    ],
+    "text": "Student teams demonstrated their projects. Semi-finals were scheduled for 28 April and project evaluation for 28–29 April."
+  },
+  {
+    "id": "udbhav",
+    "title": "Udbhav 2026",
+    "type": "Hackathon",
+    "poster": "udbhav.png",
+    "ranges": [
+      [
+        "2026-03-05",
+        "2026-03-06"
+      ]
+    ],
+    "venue": "CR Rao AIMSCS",
+    "text": "A two-day internal hackathon with mentor rounds, a coding sprint and cultural breaks."
+  },
+  {
+    "id": "100-days",
+    "title": "100 Days of Code",
+    "type": "Challenge",
+    "poster": "100-days.png",
+    "ranges": [],
+    "timing": "2026 · dates to be announced",
+    "text": "A coding programme progressing from fundamentals to projects and a final hackathon."
+  },
+  {
+    "id": "odyssey",
+    "title": "The Odyssey",
+    "type": "Contest",
+    "poster": "odyssey.png",
+    "ranges": [],
+    "timing": "2026 · date to be announced",
+    "text": "A timed cryptology challenge inspired by the Odyssey."
+  },
+  {
+    "id": "kickoff",
+    "title": "Varchas · Season kick-off",
+    "type": "Championship",
+    "source": "https://varchas-26.vercel.app/",
+    "ranges": [
+      [
+        "2026-08-05"
+      ]
+    ],
+    "venue": "CR Rao AIMSCS auditorium",
+    "text": "Launch of the 2026 technical championship."
+  },
+  {
+    "id": "gen-ai",
+    "title": "Varchas · Gen AI",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/gen-ai",
+    "ranges": [
+      [
+        "2026-08-12"
+      ]
+    ],
+    "hours": "2:30–4:30 PM IST",
+    "venue": "Research Staff Room (Big)",
+    "winner": "Tesseract",
+    "text": "Teams used generative AI for image creation, poster design and visual storytelling."
+  },
+  {
+    "id": "data-ml",
+    "title": "Varchas · Data ML",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/data-ml",
+    "ranges": [
+      [
+        "2026-08-15",
+        "2026-09-12"
+      ]
+    ],
+    "winner": "Team Vortex",
+    "text": "A four-week machine learning challenge using a common dataset."
+  },
+  {
+    "id": "coding-with-documentation",
+    "title": "Varchas · Coding with Documentation",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/coding-with-documentation",
+    "ranges": [
+      [
+        "2026-08-20"
+      ]
+    ],
+    "hours": "1:30–4:30 PM IST",
+    "venue": "Research Staff Room (Big)",
+    "winner": "Cicada 3301",
+    "text": "Teams solved problems in an unfamiliar language using its offline documentation."
+  },
+  {
+    "id": "cryptology",
+    "title": "Varchas · Cryptology",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/cryptology",
+    "ranges": [],
+    "year": 2026,
+    "archived": true,
+    "timing": "2026 · exact event day unconfirmed",
+    "winner": "INGLOURIOUS HASHTARDS",
+    "text": "Teams solved ciphers to claim territories on a shared map."
+  },
+  {
+    "id": "treasure-hunt",
+    "title": "Varchas · Treasure Hunt (CTF)",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/leaderboard",
+    "ranges": [
+      [
+        "2026-10-14"
+      ]
+    ],
+    "prefix": "Results published",
+    "winner": "Cicada 3301",
+    "text": "Teams followed a chain of CTF clues to a campus location. The calendar marks publication of the standings."
+  },
+  {
+    "id": "competitive-programming",
+    "title": "Varchas · Competitive Programming",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/competitive-programming",
+    "ranges": [],
+    "timing": "October 2026 · week 2 planned, exact day unconfirmed",
+    "text": "A timed round of algorithmic problems scored by an automated judge."
+  },
+  {
+    "id": "ideathon",
+    "title": "Varchas · Ideathon",
+    "type": "Contest",
+    "source": "https://varchas-26.vercel.app/events/ideathon",
+    "ranges": [],
+    "timing": "October 2026 · week 3 planned, exact day unconfirmed",
+    "text": "Teams present an idea, working prototype and pitch."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "group": "core",
+    "name": "G. Tanmay",
+    "role": "Club Captain",
+    "domains": "Core",
+    "socials": {
+      "LinkedIn": "https://www.linkedin.com/in/tanmay-gunnam-7bb335285/",
+      "GitHub": "https://github.com/ProgrammingClub22"
+    }
+  },
+  {
+    "group": "core",
+    "name": "Tejas Satyanarayana",
+    "role": "Lead Associate Coordinator",
+    "domains": "Core"
+  },
+  {
+    "group": "core",
+    "name": "Namratha Killari",
+    "role": "Lead Associate Coordinator",
+    "domains": "Core"
+  },
+  {
+    "group": "leads",
+    "name": "Sahas Cherukuri",
+    "role": "Cryptology Lead",
+    "domains": "Tech"
+  },
+  {
+    "group": "leads",
+    "name": "Tarun Polavarapu",
+    "role": "Cryptology Associate Lead",
+    "domains": "Tech"
+  },
+  {
+    "group": "leads",
+    "name": "Veda Samhitha Vutla",
+    "role": "Design Deputy",
+    "domains": "Design"
+  },
+  {
+    "group": "leads",
+    "name": "Samyuktha Rudraraju",
+    "role": "Technical Deputy",
+    "domains": "Tech"
+  },
+  {
+    "group": "core",
+    "name": "Tejasri Kesana",
+    "role": "Deputy Coordinator",
+    "domains": "Core"
+  },
+  {
+    "group": "core",
+    "name": "Kshitij Harikrishnan",
+    "role": "Deputy Coordinator",
+    "domains": "Core"
+  },
+  {
+    "group": "leads",
+    "name": "Baggaam Vennela",
+    "role": "Event Management Lead",
+    "domains": "Events"
+  },
+  {
+    "group": "leads",
+    "name": "Sree Medha Vedantham",
+    "role": "Event Management Lead",
+    "domains": "Events"
+  },
+  {
+    "group": "leads",
+    "name": "Santhosh Pasumarthi",
+    "role": "Event Management Lead",
+    "domains": "Events"
+  },
+  {
+    "group": "leads",
+    "name": "LNV Lochan CH",
+    "role": "Finance Lead",
+    "domains": "Tech"
+  },
+  {
+    "group": "leads",
+    "name": "Sai Mourya Mallobha",
+    "role": "Social Media Deputy",
+    "domains": "Content"
+  },
+  {
+    "group": "leads",
+    "name": "Syed Aasimuddin",
+    "role": "Social Media Deputy",
+    "domains": "Content"
+  },
+  {
+    "group": "leads",
+    "name": "Mukesh Reddy M",
+    "role": "CTF Deputy",
+    "domains": "Tech"
+  }
+]

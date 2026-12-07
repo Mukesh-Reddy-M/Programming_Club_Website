@@ -1,0 +1,98 @@
+/* The shared terminal shell and its theme tokens come from the platform. */
+.events-page {--line:1px solid var(--border)}
+.events-page .team-intro {border:0;padding-bottom:12px}
+.events-page .demo,.events-page time,.events-page small,.year,.empty {font:12px/1.6 var(--mono);color:var(--muted)}
+.demo {margin-bottom:24px}
+.events-page button,.events-page a {transition:background-color .15s,border-color .15s,color .15s}
+.events-page nav [aria-current] {color:var(--accent)}
+.events-page button {cursor:pointer}
+.events-page button:hover {border-color:var(--accent)}
+.events-page :is(.calendar,.event-card,.side-next,#highlights,#featured) {background:var(--panel);border:var(--line);border-radius:8px}
+.events-page :is(.kind,.status,.stamp) {display:inline-block;font:600 11px/1.4 var(--mono);padding:4px 8px;border-radius:5px}
+[data-kind=Workshop] {--tone:#5eead4}
+[data-kind=Hackathon] {--tone:#c4a5ff}
+[data-kind=Contest] {--tone:#ffd479}
+[data-kind=Talk] {--tone:#8ec6ff}
+[data-kind=Social] {--tone:#ffa8ce}
+.events-page:has(.theme input:checked) [data-kind=Workshop] {--tone:#086858}
+.events-page:has(.theme input:checked) [data-kind=Hackathon] {--tone:#65419a}
+.events-page:has(.theme input:checked) [data-kind=Contest] {--tone:#825606}
+.events-page:has(.theme input:checked) [data-kind=Talk] {--tone:#195da1}
+.events-page:has(.theme input:checked) [data-kind=Social] {--tone:#913a64}
+.kind {color:var(--tone);background:color-mix(in srgb,var(--tone) 10%,var(--panel))}
+.status {color:var(--muted);border:var(--line)}
+.status[data-status=Open] {color:var(--accent)}
+.status[data-status="Filling fast"] {background:#473620;color:#ffda90}
+.status[data-status="Sold out"] {background:#402d37;color:#ffc2d0}
+/* A patterned timetable banner uses a continuous trace across a drafting grid. */
+.events-page #featured {display:grid;grid-template-columns:1fr auto;overflow:hidden;border-color:color-mix(in srgb,var(--accent) 55%,var(--border));box-shadow:0 0 24px color-mix(in srgb,var(--accent) 6%,transparent)}
+.art {height:130px;position:relative;overflow:hidden;background-color:#102f37;background-image:linear-gradient(90deg,#122638aa,transparent),repeating-linear-gradient(0deg,transparent 0 19px,#78d9d01c 19px 20px),repeating-linear-gradient(90deg,transparent 0 19px,#78d9d01c 19px 20px)}
+.art:empty::after {content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 8px,#72dbbe 8px 10px);clip-path:polygon(0 68%,20% 68%,26% 20%,52% 20%,58% 65%,75% 65%,83% 8%,100% 8%,100% 36%,85% 36%,77% 93%,56% 93%,50% 48%,28% 48%,22% 96%,0 96%)}
+.art img {display:block;width:100%;height:100%;object-fit:cover}
+#featured>.art {grid-column:1/-1}
+.feature-copy,.feature-actions {padding:24px}
+.feature-copy p,.event-card p,#drawer p {margin:8px 0;color:var(--muted)}
+.events-page .feature-copy h2 {margin:8px 0;font-size:clamp(26px,4vw,46px)}
+.feature-actions {display:grid;align-content:center;gap:8px;text-align:center}
+.feature-actions strong {font:600 clamp(14px,2vw,20px) var(--mono);color:var(--accent)}
+.events-page a.register {display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:var(--bg);border-radius:5px;padding:8px 14px;font-weight:700}
+.events-page a[aria-disabled=true] {background:var(--surface);color:var(--muted);cursor:default}
+.feature-actions a[data-placeholder],#drawer a[data-placeholder] {text-decoration:underline;text-underline-offset:3px}
+.filterbar,.filterbar>div,.event-actions,.monthbar {display:flex;align-items:center;gap:8px}
+.filterbar {margin:32px 0 24px;padding:16px 0;flex-wrap:wrap;justify-content:space-between;border-block:var(--line)}
+.filterbar button {border-radius:20px;white-space:nowrap}
+.events-page [aria-pressed=true] {background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.schedule {display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:24px;align-items:start}
+#sidebar {position:sticky;top:16px;display:grid;gap:16px}
+.calendar,.side-next,.event-card {padding:16px}
+.stop {display:grid;grid-template-columns:84px 1fr;align-items:start;position:relative;padding-bottom:16px}
+.stop::before {content:'';position:absolute;top:0;bottom:0;left:32px;border-left:var(--line)}
+.stamp {position:relative;justify-self:start;margin-top:16px;background:var(--bg);border:var(--line);text-transform:uppercase}
+.event-card {position:relative;transition:border-color .15s}
+.event-card:is(:hover,:focus-within) {border-color:var(--accent)}
+.events-page .event-card h3,.events-page .side-next h3 {margin:10px 0 4px;font-size:19px}
+.event-actions {flex-wrap:wrap;margin-top:16px}
+.side-next button {display:block;margin-top:16px}
+.monthbar {justify-content:space-between;font:13px var(--mono)}
+.days {display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;margin-top:12px;font:13px var(--mono)}
+.days>b,.days>span,.days>button {display:grid;align-content:center;justify-content:center;min-height:36px}
+.days>b {color:var(--muted)}
+.days button {position:relative;background:var(--surface);color:var(--text);padding:0;border:var(--line)}
+.days button span {position:absolute;bottom:3px;left:0;right:0;display:flex;justify-content:center;gap:2px}
+.days i {background:var(--tone);width:5px;height:5px;border-radius:50%}
+#month .calendar {margin-bottom:16px}
+#month .days>span,#month .days>button {min-height:56px}
+.events-page h3.year {font:14px var(--mono);margin:16px 0;color:var(--accent)}
+.archive {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.archive .art {margin:-16px -16px 12px;height:144px}
+.archive button {position:absolute;top:96px;left:16px;background:var(--bg);color:var(--text)}
+@media(hover:hover){.archive button {opacity:0}.archive article:is(:hover,:focus-within) button {opacity:1}}
+.empty {padding:32px;border:1px dashed var(--border)}
+#highlights {display:grid;grid-template-columns:repeat(4,1fr);margin:40px 0 16px;padding:24px;gap:16px}
+#highlights strong,#highlights span {display:block}
+#highlights strong {font:700 28px var(--mono);color:var(--accent)}
+/* Native modal supplies inert background and Escape handling. */
+#drawer {position:fixed;inset:0 0 0 auto;margin:0;width:min(500px,100%);max-width:100%;height:100dvh;max-height:100dvh;overflow:auto;padding:24px;background:var(--panel);color:var(--text);border:0;border-left:var(--line)}
+#drawer::backdrop {background:#050911ba}
+#close-drawer {position:sticky;top:0;float:right;z-index:1;width:44px;height:44px;background:var(--bg)}
+#drawer .art {margin:-24px -24px 20px;height:160px}
+#drawer h2,#drawer h3 {margin:16px 0 8px}
+#drawer dl {display:grid;grid-template-columns:auto 1fr;gap:6px 16px;padding-block:16px;border-block:var(--line)}
+#drawer dt {color:var(--muted)} #drawer dd {margin:0}
+#drawer ul {border-left:2px solid var(--accent);padding-left:24px}
+.organizer,.gallery {padding:12px;border:var(--line);border-radius:6px}
+.gallery {width:100%;background:var(--bg)}
+#share-result {overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){.empty span {animation:cursor 1s steps(2,end) infinite}@keyframes cursor {50%{opacity:0}}}
+@media(max-width:900px){.schedule {grid-template-columns:1fr}#sidebar {position:static;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .events-page #featured,#sidebar,.archive {grid-template-columns:1fr}
+  .feature-copy,.feature-actions {padding:16px}.feature-actions {text-align:left;padding-top:0}
+  .filterbar #types {overflow-x:auto;max-width:100%;padding:4px}
+  .stop {display:block}.stop::before {display:none}.stamp {margin:0 0 8px}
+  #highlights {grid-template-columns:1fr 1fr}#drawer {width:100%;border:0}
+  .archive button {opacity:1}.events-page .join {align-items:flex-start;flex-direction:column}
+}
+.events-page [data-kind=Festival],.events-page [data-kind=Championship] {--tone:var(--accent)}
+.events-page [data-kind=Challenge] {--tone:var(--text)}
+#drawer-body form label:not([hidden]){display:grid;gap:4px;margin:12px 0}#drawer-body form input{padding:8px;background:var(--panel);color:var(--text);border:1px solid var(--border)}#drawer-body form output{display:block}

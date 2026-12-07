@@ -1,0 +1,27 @@
+# Local application state and backups
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.*
+*.db
+*.db-*
+*.db.*
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python, Node, and OS-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+
+# Local test and generated output
+.pytest_cache/
+generated_images/
+assets/events/uploads/

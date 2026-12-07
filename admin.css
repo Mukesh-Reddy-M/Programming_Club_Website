@@ -1,0 +1,36 @@
+/* Scoped admin layout; the public navigation and theme remain shared. */
+.admin [hidden]{display:none!important}
+.admin-intro{max-width:1100px;margin:40px auto 0;padding:0 24px}
+.admin-intro>p:first-child{font-family:Menlo,monospace;color:var(--accent)}
+.admin-intro h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;margin:8px 0}
+.admin-intro h1 span{color:var(--accent)}
+.admin-intro p,.admin-intro small,.admin aside p,#content-state{color:var(--muted)}
+.admin-intro small{display:block;margin-top:8px}
+.admin-sections{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 0;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.admin button{min-height:44px;cursor:pointer}
+.admin-sections [aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.admin :is(button,input,textarea,select):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.admin main{max-width:1100px;margin:auto;grid-template-columns:240px minmax(0,1fr)}
+.admin form{padding:24px;background:var(--panel);border:1px solid var(--border);border-radius:8px}
+.admin form footer{padding:16px 0;border-top:1px solid var(--border);margin-top:24px}
+.admin form select{display:block;width:100%;padding:10px;margin-top:4px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:6px}
+.admin form :is(input,textarea){background:var(--bg)}
+.admin aside button{width:100%;white-space:normal;overflow-wrap:anywhere}
+.admin aside h2{margin-top:0}.admin aside p{margin-bottom:16px}
+#content-fields textarea{min-height:160px}
+.admin button:disabled{opacity:.5;cursor:wait}
+.admin output{width:100%;overflow-wrap:anywhere}
+@media(max-width:700px){.admin main{grid-template-columns:1fr;gap:24px}.admin form{padding:16px}.admin-intro{margin-top:24px;padding:0 12px}}
+.admin-intro,.admin main,.admin main>*{min-width:0}
+.admin .site-nav>div{display:flex;align-items:center;gap:8px}
+#module-panel{display:block}#module-body{overflow-wrap:anywhere}
+.report-table,#validation-results{overflow:auto;max-width:100%}
+.admin table{border-collapse:collapse;width:100%}.admin th,.admin td{text-align:left;padding:8px;border-bottom:1px solid var(--border)}
+.admin aside small{display:block;color:var(--muted)}.admin aside [aria-pressed=true]{border-color:var(--accent)}
+.admin [aria-invalid=true]{outline:2px solid #f08870}
+.markdown-preview,.dashboard-cards article{padding:16px;border:1px solid var(--border);border-radius:8px;overflow-wrap:anywhere}
+.dashboard-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin:16px 0}
+.admin dialog{max-width:min(90vw,800px);background:var(--panel);color:var(--text);border:1px solid var(--border)}
+.admin dialog pre,.markdown-preview pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:700px){.admin main{grid-template-columns:minmax(0,1fr)}.admin footer button{white-space:normal}.admin-intro nav{height:auto;overflow:visible}}
+@media(min-width:900px){.admin label:has(+.markdown-preview){width:49%;display:inline-block;vertical-align:top}.admin .markdown-preview{display:inline-block;width:49%;margin:12px 0 12px 2%;vertical-align:top}}
